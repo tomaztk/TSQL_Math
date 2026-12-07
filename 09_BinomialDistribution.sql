@@ -1,0 +1,2 @@
+USE [SQLMath];
+GO
