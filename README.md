@@ -12,7 +12,7 @@ This is a series of blogposts for Advent 2026.
   - Advent of 2026, Day 04 – T-SQL Math – Prime  factorization ([blog post](https://tomaztsql.wordpress.com/2026/12/04/advent-of-2026-day-04-t-sql-math-prime-factorization/))
   - Advent of 2026, Day 05 – T-SQL Math – Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL ([blog post](https://tomaztsql.wordpress.com/2026/12/05/advent-of-2026-day-05-t-sql-math-greatest-common-divisor-gcd-and-least-common-multiple-lcm-in-t-sql/))
   - Advent of 2026, Day 06 – T-SQL Math – Monte Carlo estimation of PI ([blog post](https://tomaztsql.wordpress.com/2026/12/06/advent-of-2026-day-06-t-sql-math-monte-carlo-estimation-of-pi/))
-  - Advent of 2026, Day 07 – T-SQL Math – Random Walk ([blog post] (https://tomaztsql.wordpress.com/2026/12/07/advent-of-2026-day-07-t-sql-math-random-walks/))
+  - Advent of 2026, Day 07 – T-SQL Math – Random Walk ([blog post](https://tomaztsql.wordpress.com/2026/12/07/advent-of-2026-day-07-t-sql-math-random-walks/))
 
 
 ## Cloning the repository
