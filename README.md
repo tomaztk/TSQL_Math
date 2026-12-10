@@ -14,6 +14,8 @@ This is a series of blogposts for Advent 2026.
   - Advent of 2026, Day 06 – T-SQL Math – Monte Carlo estimation of PI ([blog post](https://tomaztsql.wordpress.com/2026/12/06/advent-of-2026-day-06-t-sql-math-monte-carlo-estimation-of-pi/))
   - Advent of 2026, Day 07 – T-SQL Math – Random Walk ([blog post](https://tomaztsql.wordpress.com/2026/12/07/advent-of-2026-day-07-t-sql-math-random-walks/))
   -  Advent of 2026, Day 08 – T-SQL Math – Normal distribution ([blog post](https://tomaztsql.wordpress.com/2026/12/08/advent-of-2026-day-08-t-sql-math-normal-distribution/))
+  -  Advent of 2026, Day 09 – T-SQL Math - Binomial distribution ([blog post](https://tomaztsql.wordpress.com/2026/12/09/advent-of-2026-day-09-t-sql-math-binomial-distribution/)
+  -  Advent of 2026, Day 10 – T-SQL Math – Calculating Probabilities ([blog post](https://tomaztsql.wordpress.com/2026/12/10/advent-of-2026-day-10-t-sql-math-probability-calculations/))
 
 
 ## Cloning the repository
