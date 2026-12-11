@@ -17,6 +17,7 @@ This is a series of blogposts for Advent 2026.
   -  Advent of 2026, Day 09 – T-SQL Math - Binomial distribution ([blog post](https://tomaztsql.wordpress.com/2026/12/09/advent-of-2026-day-09-t-sql-math-binomial-distribution/)
   -  Advent of 2026, Day 10 – T-SQL Math – Calculating Probabilities ([blog post](https://tomaztsql.wordpress.com/2026/12/10/advent-of-2026-day-10-t-sql-math-probability-calculations/))
   -  Advent of 2026, Day 11 – T-SQL Math – Bayesian Inference ([blog post](https://tomaztsql.wordpress.com/2026/12/11/advent-of-2026-day-11-t-sql-math-bayesian-inference/))
+  -  Advent of 2026, Day 12 – T-SQL Math – Matrix Multiplication ([blog post](https://tomaztsql.wordpress.com/2026/12/12/advent-of-2026-day-12-t-sql-math-matrix-multiplication/))
 
 
 ## Cloning the repository
