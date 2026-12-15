@@ -18,9 +18,9 @@ This is a series of blogposts for Advent 2026.
   -  Advent of 2026, Day 10 – T-SQL Math – Calculating Probabilities ([blog post](https://tomaztsql.wordpress.com/2026/12/10/advent-of-2026-day-10-t-sql-math-probability-calculations/))
   -  Advent of 2026, Day 11 – T-SQL Math – Bayesian Inference ([blog post](https://tomaztsql.wordpress.com/2026/12/11/advent-of-2026-day-11-t-sql-math-bayesian-inference/))
   -  Advent of 2026, Day 12 – T-SQL Math – Matrix Multiplication ([blog post](https://tomaztsql.wordpress.com/2026/12/12/advent-of-2026-day-12-t-sql-math-matrix-multiplication/))
-  - Advent of 2026, Day 13 – T-SQL Math – Linear Algebra ([blog post]((https://tomaztsql.wordpress.com/2026/12/13/advent-of-2026-day-13-t-sql-math-linear-algebra/))
-  - Advent of 2026, Day 14 – T-SQL Math – Fourier Transformation ([blog post]((https://tomaztsql.wordpress.com/2026/12/14/advent-of-2026-day-14-t-sql-math-linear-algebra/))
-  - Advent of 2026, Day 15 – T-SQL Math – Numerical Integration ([blog post]((https://tomaztsql.wordpress.com/2026/12/15/advent-of-2026-day-15-t-sql-math-numerical-integration/))
+  - Advent of 2026, Day 13 – T-SQL Math – Linear Algebra ([blog post](https://tomaztsql.wordpress.com/2026/12/13/advent-of-2026-day-13-t-sql-math-linear-algebra/))
+  - Advent of 2026, Day 14 – T-SQL Math – Fourier Transformation ([blog post](https://tomaztsql.wordpress.com/2026/12/14/advent-of-2026-day-14-t-sql-math-linear-algebra/))
+  - Advent of 2026, Day 15 – T-SQL Math – Numerical Integration ([blog post](https://tomaztsql.wordpress.com/2026/12/15/advent-of-2026-day-15-t-sql-math-numerical-integration/))
 
 
 
