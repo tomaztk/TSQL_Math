@@ -22,6 +22,8 @@ This is a series of blogposts for Advent 2026.
   - Advent of 2026, Day 14 – T-SQL Math – Fourier Transformation ([blog post](https://tomaztsql.wordpress.com/2026/12/14/advent-of-2026-day-14-t-sql-math-linear-algebra/))
   - Advent of 2026, Day 15 – T-SQL Math – Numerical Integration ([blog post](https://tomaztsql.wordpress.com/2026/12/15/advent-of-2026-day-15-t-sql-math-numerical-integration/))
   - Advent of 2026, Day 16 – T-SQL Math – Newton-Raphson method ([blog post](https://tomaztsql.wordpress.com/2026/12/16/advent-of-2026-day-16-t-sql-math-newton-raphson-method/))
+  - Advent of 2026, Day 17 – T-SQL Math – Numerical Optimization ([blog post](https://tomaztsql.wordpress.com/2026/12/17/advent-of-2026-day-17-t-sql-math-numerical-optimization/))
+
 
 
 
