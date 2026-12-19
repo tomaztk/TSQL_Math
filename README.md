@@ -24,6 +24,10 @@ This is a series of blogposts for Advent 2026.
   - Advent of 2026, Day 16 – T-SQL Math – Newton-Raphson method ([blog post](https://tomaztsql.wordpress.com/2026/12/16/advent-of-2026-day-16-t-sql-math-newton-raphson-method/))
   - Advent of 2026, Day 17 – T-SQL Math – Numerical Optimization ([blog post](https://tomaztsql.wordpress.com/2026/12/17/advent-of-2026-day-17-t-sql-math-numerical-optimization/))
   - Advent of 2026, Day 18 – T-SQL Math – Monte Carlo Integration ([blog post](https://tomaztsql.wordpress.com/2026/12/18/advent-of-2026-day-17-t-sql-math-monte-carlo-integration/))
+  - Advent of 2026, Day 19 – T-SQL Math – Markov Chains ([blog post](https://tomaztsql.wordpress.com/2026/12/19/advent-of-2026-day-19-t-sql-math-markov-chains/))
+  
+  
+
   
 
 
