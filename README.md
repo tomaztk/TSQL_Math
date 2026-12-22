@@ -27,6 +27,8 @@ This is a series of blogposts for Advent 2026.
   - Advent of 2026, Day 19 – T-SQL Math – Markov Chains ([blog post](https://tomaztsql.wordpress.com/2026/12/19/advent-of-2026-day-19-t-sql-math-markov-chains/))
   - Advent of 2026, Day 20 – T-SQL Math – Eigenvalues and Eigenvectors ([blog post](https://tomaztsql.wordpress.com/2026/12/20/advent-of-2026-day-20-t-sql-math-eigenvalues-and-eigenvectors/))
   - Advent of 2026, Day 21 – T-SQL Math – Principal component analysis ([blog post](https://tomaztsql.wordpress.com/2026/12/21/advent-of-2026-day-21-t-sql-math-principal-component-analysis/))
+  - Advent of 2026, Day 22 – T-SQL Math – Linear regression ([blog post](https://tomaztsql.wordpress.com/2026/12/22/advent-of-2026-day-22-t-sql-math-linear-regression/))
+
 
 
 
