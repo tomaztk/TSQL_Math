@@ -30,7 +30,7 @@ This is a series of blogposts for Advent 2026.
   - Advent of 2026, Day 22 – T-SQL Math – Linear regression ([blog post](https://tomaztsql.wordpress.com/2026/12/22/advent-of-2026-day-22-t-sql-math-linear-regression/))
   - Advent of 2026, Day 23 – T-SQL Math – Logistic regression ([blog post](https://tomaztsql.wordpress.com/2026/12/23/advent-of-2026-day-23-t-sql-math-logistic-regression/))
   - Advent of 2026, Day 24 – T-SQL Math – K-means Clustering ([blog post](https://tomaztsql.wordpress.com/2026/12/24/advent-of-2026-day-24-t-sql-math-k-means-clustering/))
-
+  - Advent of 2026, Day 25 – T-SQL Math – Wishlist and 25 days of T-SQL Math ([blog post](https://tomaztsql.wordpress.com/2026/12/25/advent-of-2026-day-25-t-sql-math-wishlist-and-25-days-of-t-sql-math/)
 
 
 
